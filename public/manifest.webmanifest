@@ -1,0 +1,10 @@
+{
+  "name": "HisabMate",
+  "short_name": "HisabMate",
+  "description": "Calculate. Track. Stay in Control.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#123d35",
+  "icons": [{ "src": "/hisabmate.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
