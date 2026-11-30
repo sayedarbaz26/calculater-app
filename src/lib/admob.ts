@@ -14,9 +14,9 @@ const TEST_ADS: AdConfig = {
 }
 
 const PROD_ADS: AdConfig = {
-  banner: 'ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX', // Replace with your banner ad unit ID
-  interstitial: 'ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX', // Replace with your interstitial ad unit ID
-  rewarded: 'ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX', // Replace with your rewarded ad unit ID
+  banner: 'ca-app-pub-8866491641984074/2909783999',
+  interstitial: 'ca-app-pub-8866491641984074/8864431216',
+  rewarded: 'ca-app-pub-8866491641984074/7012680531',
 }
 
 const isNative = Capacitor.isNativePlatform()
